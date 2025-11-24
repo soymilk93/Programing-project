@@ -374,7 +374,7 @@ void calculateAndPrintGPA(const struct Course* courses, int count, const char* t
     printf("ÀÌ¼ö ÇÐÁ¡: %.1f\n", earned);
     printf("Æò±Õ(4.3): %.2f\n", gpa43);
     printf("Æò±Õ(4.5): %.2f\n", gpa45);
-    printf("=============\n");
+    printf("===================\n");
 }
 
 void calculateResults(const struct Course* courses, int courseCount) {
