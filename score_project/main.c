@@ -65,7 +65,7 @@ int main() {
     int courseCount = 0;
     int choice;
 
-    printf("--- 학점 관리 프로그램 (계절학기 지원) ---\n");
+    printf("--- 학점 관리 프로그램 ---\n");
     courseCount = loadData(courses, FILENAME);
     if (courseCount > 0) {
         printf("저장된 %d개의 과목 데이터를 불러왔습니다.\n", courseCount);
